@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.example.cleanarchitecturewithmvvm"
-    compileSdk = 33
+    compileSdk = 34
 
     defaultConfig {
         applicationId = "com.example.cleanarchitecturewithmvvm"
@@ -43,4 +43,6 @@ dependencies {
     implementation("com.squareup.retrofit2:retrofit:2.9.0")
     implementation("com.squareup.retrofit2:converter-gson:2.9.0")
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0")
+    implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.7.0")
+    implementation("androidx.constraintlayout:constraintlayout:2.1.4")
 }
